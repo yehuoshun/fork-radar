@@ -1,7 +1,7 @@
 {
   "owner": "yehuoshun",
   "source": "https://github.com/yehuoshun",
-  "generated_at": "2026-11-28T06:26:56Z",
+  "generated_at": "2026-11-29T05:46:06Z",
   "api_calls": 14,
   "total_repos": 71,
   "fork_count": 7,
@@ -85,7 +85,7 @@
         "html_url": "https://github.com/punkpeye/awesome-mcp-servers",
         "description": "A collection of MCP servers.",
         "language": null,
-        "stars": 98585,
+        "stars": 98615,
         "archived": false,
         "default_branch": "main",
         "pushed_at": "2026-11-26T22:26:12Z"
