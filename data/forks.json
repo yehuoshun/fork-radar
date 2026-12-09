@@ -1,7 +1,7 @@
 {
   "owner": "yehuoshun",
   "source": "https://github.com/yehuoshun",
-  "generated_at": "2026-12-08T09:56:15Z",
+  "generated_at": "2026-12-09T09:50:44Z",
   "api_calls": 16,
   "total_repos": 71,
   "fork_count": 8,
@@ -54,7 +54,7 @@
         "html_url": "https://github.com/zackchewa/awesome-china-mcp",
         "description": "Curated index of MCP servers for Chinese apps — connect your AI agent to 高德地图, 12306, 小红书, 飞书, 语雀, A股 and more. The open-source 'Composio for China'.",
         "language": null,
-        "stars": 194,
+        "stars": 196,
         "archived": false,
         "default_branch": "main",
         "pushed_at": "2026-12-07T07:47:45Z"
@@ -85,15 +85,15 @@
         "html_url": "https://github.com/punkpeye/awesome-mcp-servers",
         "description": "A collection of MCP servers.",
         "language": null,
-        "stars": 98935,
+        "stars": 98971,
         "archived": false,
         "default_branch": "main",
-        "pushed_at": "2026-12-08T03:59:54Z"
+        "pushed_at": "2026-12-09T00:21:17Z"
       },
       "sync": {
         "state": "behind",
         "ahead_by": 0,
-        "behind_by": 233,
+        "behind_by": 239,
         "total_commits": 0,
         "base_branch": "main",
         "head_branch": "main"
@@ -124,13 +124,13 @@
       "full_name": "yehuoshun/magpie-auto-checkin",
       "html_url": "https://github.com/yehuoshun/magpie-auto-checkin",
       "description": "Magpie 签到管家本地维护分支：new-api / sub2api 站点每日自动签到，新增 OmniAI 适配",
-      "language": null,
+      "language": "JavaScript",
       "topics": [],
       "stars": 0,
       "archived": false,
       "default_branch": "master",
       "created_at": "2026-12-08T09:38:13Z",
-      "pushed_at": "2026-12-08T09:54:44Z",
+      "pushed_at": "2026-12-08T10:17:50Z",
       "upstream": {
         "full_name": "connoryang331/magpie-auto-checkin",
         "html_url": "https://github.com/connoryang331/magpie-auto-checkin",
@@ -143,9 +143,9 @@
       },
       "sync": {
         "state": "ahead",
-        "ahead_by": 2,
+        "ahead_by": 5,
         "behind_by": 0,
-        "total_commits": 2,
+        "total_commits": 5,
         "base_branch": "master",
         "head_branch": "master"
       }
