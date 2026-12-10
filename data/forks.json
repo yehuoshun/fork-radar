@@ -1,7 +1,7 @@
 {
   "owner": "yehuoshun",
   "source": "https://github.com/yehuoshun",
-  "generated_at": "2026-12-09T09:50:44Z",
+  "generated_at": "2026-12-10T13:09:46Z",
   "api_calls": 16,
   "total_repos": 71,
   "fork_count": 8,
@@ -57,12 +57,12 @@
         "stars": 196,
         "archived": false,
         "default_branch": "main",
-        "pushed_at": "2026-12-07T07:47:45Z"
+        "pushed_at": "2026-12-09T23:20:08Z"
       },
       "sync": {
         "state": "behind",
         "ahead_by": 0,
-        "behind_by": 8,
+        "behind_by": 10,
         "total_commits": 0,
         "base_branch": "main",
         "head_branch": "main"
@@ -85,15 +85,15 @@
         "html_url": "https://github.com/punkpeye/awesome-mcp-servers",
         "description": "A collection of MCP servers.",
         "language": null,
-        "stars": 98971,
+        "stars": 99010,
         "archived": false,
         "default_branch": "main",
-        "pushed_at": "2026-12-09T00:21:17Z"
+        "pushed_at": "2026-12-09T23:53:14Z"
       },
       "sync": {
         "state": "behind",
         "ahead_by": 0,
-        "behind_by": 239,
+        "behind_by": 241,
         "total_commits": 0,
         "base_branch": "main",
         "head_branch": "main"
@@ -136,7 +136,7 @@
         "html_url": "https://github.com/connoryang331/magpie-auto-checkin",
         "description": "Magpie 签到管家本地维护分支：new-api / sub2api 站点每日自动签到，新增 OmniAI 适配",
         "language": "JavaScript",
-        "stars": 0,
+        "stars": 1,
         "archived": false,
         "default_branch": "master",
         "pushed_at": "2026-12-06T09:22:11Z"
@@ -167,7 +167,7 @@
         "html_url": "https://github.com/anwenmp/MongoPlus",
         "description": "🔥🔥🔥使用MyBatisPlus的方式，优雅的操作MongoDB",
         "language": "Java",
-        "stars": 75,
+        "stars": 74,
         "archived": false,
         "default_branch": "dev",
         "pushed_at": "2026-11-25T02:16:43Z"

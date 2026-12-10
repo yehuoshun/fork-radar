@@ -11,7 +11,7 @@
 
 [![update](https://github.com/yehuoshun/fork-radar/actions/workflows/update.yml/badge.svg)](https://github.com/yehuoshun/fork-radar/actions/workflows/update.yml)
 
-数据快照：2026-12-09 17:50 (UTC+8)
+数据快照：2026-12-10 21:09 (UTC+8)
 
 </div>
 
@@ -49,8 +49,8 @@
 
 | 仓库 | 上游 | 语言 | 我的改动 | 状态 | 说明 |
 | --- | --- | --- | --- | --- | --- |
-| [awesome-mcp-servers](https://github.com/yehuoshun/awesome-mcp-servers) | [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) ⭐99k | — | — | ⬇️ 落后 239 | MCP 服务器总表（punkpeye），我这份是纯副本，看内容请回上游 |
-| [awesome-china-mcp](https://github.com/yehuoshun/awesome-china-mcp) | [zackchewa/awesome-china-mcp](https://github.com/zackchewa/awesome-china-mcp) ⭐196 | — | — | ⬇️ 落后 8 | 国内 App 的 MCP 服务索引 |
+| [awesome-mcp-servers](https://github.com/yehuoshun/awesome-mcp-servers) | [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) ⭐99k | — | — | ⬇️ 落后 241 | MCP 服务器总表（punkpeye），我这份是纯副本，看内容请回上游 |
+| [awesome-china-mcp](https://github.com/yehuoshun/awesome-china-mcp) | [zackchewa/awesome-china-mcp](https://github.com/zackchewa/awesome-china-mcp) ⭐196 | — | — | ⬇️ 落后 10 | 国内 App 的 MCP 服务索引 |
 
 ### ☕ Java 生态
 
@@ -59,7 +59,7 @@ MyBatis 周边与中间件扩展。
 | 仓库 | 上游 | 语言 | 我的改动 | 状态 | 说明 |
 | --- | --- | --- | --- | --- | --- |
 | [mybatis-plus-join](https://github.com/yehuoshun/mybatis-plus-join) | [bobo667/mybatis-plus-join](https://github.com/bobo667/mybatis-plus-join) ⭐147 | Java | — | ✅ 同步 | MyBatis-Plus 多表联查插件，完全照 MP 的用法写 |
-| [MongoPlus](https://github.com/yehuoshun/MongoPlus) | [anwenmp/MongoPlus](https://github.com/anwenmp/MongoPlus) ⭐75 | Java | — | ⬇️ 落后 113 | 把 MyBatis-Plus 的写法搬到 MongoDB 上；fork 过来只为跟踪上游 |
+| [MongoPlus](https://github.com/yehuoshun/MongoPlus) | [anwenmp/MongoPlus](https://github.com/anwenmp/MongoPlus) ⭐74 | Java | — | ⬇️ 落后 113 | 把 MyBatis-Plus 的写法搬到 MongoDB 上；fork 过来只为跟踪上游 |
 
 ### 🎮 游戏工具 / MOD / 资源
 
@@ -77,15 +77,15 @@ MyBatis 周边与中间件扩展。
 
 | 仓库 | 上游 | 语言 | 我的改动 | 状态 | 说明 |
 | --- | --- | --- | --- | --- | --- |
-| [magpie-auto-checkin](https://github.com/yehuoshun/magpie-auto-checkin) | [connoryang331/magpie-auto-checkin](https://github.com/connoryang331/magpie-auto-checkin) ⭐0 | JavaScript | +5 | ✏️ 领先 5 | Magpie 签到管家本地维护分支：new-api / sub2api 站点每日自动签到，新增 OmniAI 适配 |
+| [magpie-auto-checkin](https://github.com/yehuoshun/magpie-auto-checkin) | [connoryang331/magpie-auto-checkin](https://github.com/connoryang331/magpie-auto-checkin) ⭐1 | JavaScript | +5 | ✏️ 领先 5 | Magpie 签到管家本地维护分支：new-api / sub2api 站点每日自动签到，新增 OmniAI 适配 |
 
 ## 值得回头看
 
 ### ⬇️ 该同步了（3）
 
-- **[awesome-mcp-servers](https://github.com/yehuoshun/awesome-mcp-servers)** — 落后上游 239 个提交
+- **[awesome-mcp-servers](https://github.com/yehuoshun/awesome-mcp-servers)** — 落后上游 241 个提交
 - **[MongoPlus](https://github.com/yehuoshun/MongoPlus)** — 落后上游 113 个提交
-- **[awesome-china-mcp](https://github.com/yehuoshun/awesome-china-mcp)** — 落后上游 8 个提交
+- **[awesome-china-mcp](https://github.com/yehuoshun/awesome-china-mcp)** — 落后上游 10 个提交
 
 ### ✏️ 有本地改动（3）
 
