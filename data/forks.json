@@ -1,9 +1,9 @@
 {
   "owner": "yehuoshun",
   "source": "https://github.com/yehuoshun",
-  "generated_at": "2026-12-11T13:49:07Z",
+  "generated_at": "2026-12-12T13:47:07Z",
   "api_calls": 16,
-  "total_repos": 71,
+  "total_repos": 70,
   "fork_count": 8,
   "forks": [
     {
@@ -48,21 +48,21 @@
       "archived": false,
       "default_branch": "main",
       "created_at": "2026-09-14T08:46:46Z",
-      "pushed_at": "2026-11-18T01:21:53Z",
+      "pushed_at": "2026-12-11T15:08:23Z",
       "upstream": {
         "full_name": "zackchewa/awesome-china-mcp",
         "html_url": "https://github.com/zackchewa/awesome-china-mcp",
         "description": "Curated index of MCP servers for Chinese apps — connect your AI agent to 高德地图, 12306, 小红书, 飞书, 语雀, A股 and more. The open-source 'Composio for China'.",
         "language": null,
-        "stars": 199,
+        "stars": 200,
         "archived": false,
         "default_branch": "main",
         "pushed_at": "2026-12-09T23:20:08Z"
       },
       "sync": {
-        "state": "behind",
+        "state": "synced",
         "ahead_by": 0,
-        "behind_by": 10,
+        "behind_by": 0,
         "total_commits": 0,
         "base_branch": "main",
         "head_branch": "main"
@@ -79,21 +79,21 @@
       "archived": false,
       "default_branch": "main",
       "created_at": "2026-09-14T08:46:44Z",
-      "pushed_at": "2026-11-18T01:22:26Z",
+      "pushed_at": "2026-12-11T15:10:50Z",
       "upstream": {
         "full_name": "punkpeye/awesome-mcp-servers",
         "html_url": "https://github.com/punkpeye/awesome-mcp-servers",
         "description": "A collection of MCP servers.",
         "language": null,
-        "stars": 99046,
+        "stars": 99087,
         "archived": false,
         "default_branch": "main",
-        "pushed_at": "2026-12-09T23:53:14Z"
+        "pushed_at": "2026-12-11T20:39:44Z"
       },
       "sync": {
         "state": "behind",
         "ahead_by": 0,
-        "behind_by": 241,
+        "behind_by": 2,
         "total_commits": 0,
         "base_branch": "main",
         "head_branch": "main"
@@ -130,7 +130,7 @@
       "archived": false,
       "default_branch": "master",
       "created_at": "2026-12-08T09:38:13Z",
-      "pushed_at": "2026-12-08T10:17:50Z",
+      "pushed_at": "2026-12-11T17:33:34Z",
       "upstream": {
         "full_name": "connoryang331/magpie-auto-checkin",
         "html_url": "https://github.com/connoryang331/magpie-auto-checkin",
@@ -143,9 +143,9 @@
       },
       "sync": {
         "state": "ahead",
-        "ahead_by": 5,
+        "ahead_by": 12,
         "behind_by": 0,
-        "total_commits": 5,
+        "total_commits": 12,
         "base_branch": "master",
         "head_branch": "master"
       }
