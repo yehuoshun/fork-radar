@@ -1,7 +1,7 @@
 {
   "owner": "yehuoshun",
   "source": "https://github.com/yehuoshun",
-  "generated_at": "2026-12-18T04:01:57Z",
+  "generated_at": "2026-12-19T03:57:53Z",
   "api_calls": 16,
   "total_repos": 72,
   "fork_count": 8,
@@ -54,7 +54,7 @@
         "html_url": "https://github.com/zackchewa/awesome-china-mcp",
         "description": "Curated index of MCP servers for Chinese apps — connect your AI agent to 高德地图, 12306, 小红书, 飞书, 语雀, A股 and more. The open-source 'Composio for China'.",
         "language": null,
-        "stars": 204,
+        "stars": 205,
         "archived": false,
         "default_branch": "main",
         "pushed_at": "2026-12-09T23:20:08Z"
@@ -85,7 +85,7 @@
         "html_url": "https://github.com/punkpeye/awesome-mcp-servers",
         "description": "A collection of MCP servers.",
         "language": null,
-        "stars": 99319,
+        "stars": 99361,
         "archived": false,
         "default_branch": "main",
         "pushed_at": "2026-12-16T21:59:06Z"

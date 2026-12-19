@@ -11,7 +11,7 @@
 
 [![update](https://github.com/yehuoshun/fork-radar/actions/workflows/update.yml/badge.svg)](https://github.com/yehuoshun/fork-radar/actions/workflows/update.yml)
 
-数据快照：2026-12-18 12:01 (UTC+8)
+数据快照：2026-12-19 11:57 (UTC+8)
 
 </div>
 
@@ -49,8 +49,8 @@
 
 | 仓库 | 上游 | 语言 | 我的改动 | 状态 | 说明 |
 | --- | --- | --- | --- | --- | --- |
-| [awesome-mcp-servers](https://github.com/yehuoshun/awesome-mcp-servers) | [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) ⭐99.3k | — | — | ⬇️ 落后 18 | MCP 服务器总表（punkpeye），我这份是纯副本，看内容请回上游 |
-| [awesome-china-mcp](https://github.com/yehuoshun/awesome-china-mcp) | [zackchewa/awesome-china-mcp](https://github.com/zackchewa/awesome-china-mcp) ⭐204 | — | — | ✅ 同步 | 国内 App 的 MCP 服务索引 |
+| [awesome-mcp-servers](https://github.com/yehuoshun/awesome-mcp-servers) | [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) ⭐99.4k | — | — | ⬇️ 落后 18 | MCP 服务器总表（punkpeye），我这份是纯副本，看内容请回上游 |
+| [awesome-china-mcp](https://github.com/yehuoshun/awesome-china-mcp) | [zackchewa/awesome-china-mcp](https://github.com/zackchewa/awesome-china-mcp) ⭐205 | — | — | ✅ 同步 | 国内 App 的 MCP 服务索引 |
 
 ### ☕ Java 生态
 
