@@ -1,7 +1,7 @@
 {
   "owner": "yehuoshun",
   "source": "https://github.com/yehuoshun",
-  "generated_at": "2026-12-26T04:42:59Z",
+  "generated_at": "2026-12-27T04:29:29Z",
   "api_calls": 16,
   "total_repos": 74,
   "fork_count": 8,
@@ -54,7 +54,7 @@
         "html_url": "https://github.com/zackchewa/awesome-china-mcp",
         "description": "Curated index of MCP servers for Chinese apps — connect your AI agent to 高德地图, 12306, 小红书, 飞书, 语雀, A股 and more. The open-source 'Composio for China'.",
         "language": null,
-        "stars": 214,
+        "stars": 217,
         "archived": false,
         "default_branch": "main",
         "pushed_at": "2026-12-09T23:20:08Z"
@@ -85,7 +85,7 @@
         "html_url": "https://github.com/punkpeye/awesome-mcp-servers",
         "description": "A collection of MCP servers.",
         "language": null,
-        "stars": 99594,
+        "stars": 99624,
         "archived": false,
         "default_branch": "main",
         "pushed_at": "2026-12-23T01:38:15Z"
@@ -170,12 +170,12 @@
         "stars": 74,
         "archived": false,
         "default_branch": "dev",
-        "pushed_at": "2026-12-25T17:59:16Z"
+        "pushed_at": "2026-12-26T17:37:26Z"
       },
       "sync": {
         "state": "behind",
         "ahead_by": 0,
-        "behind_by": 114,
+        "behind_by": 117,
         "total_commits": 0,
         "base_branch": "dev",
         "head_branch": "master"
@@ -198,7 +198,7 @@
         "html_url": "https://github.com/bobo667/mybatis-plus-join",
         "description": "mybatis-plus-join 多表插件 完全按照mp的用法来做，你只要会mp，那你就会用mpj，无感引入，不会对之前的业务产生一点点影响，采用扩展方式来集成mp,更容易适配版本，后期mp版本升级，您不用更改东西，只需要更新版本就行，自定义返回Vo，自定义表别名，自定义查询字段，骚操作爽到爆，让你在喝有时间喝下午茶的时间，还能再吃点心（目前支持大部分主流版本 ）",
         "language": "Java",
-        "stars": 147,
+        "stars": 146,
         "archived": false,
         "default_branch": "main",
         "pushed_at": "2025-10-29T11:41:45Z"
