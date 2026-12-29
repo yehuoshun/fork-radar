@@ -1,9 +1,9 @@
 {
   "owner": "yehuoshun",
   "source": "https://github.com/yehuoshun",
-  "generated_at": "2026-12-28T04:54:40Z",
+  "generated_at": "2026-12-29T06:00:07Z",
   "api_calls": 16,
-  "total_repos": 74,
+  "total_repos": 75,
   "fork_count": 8,
   "forks": [
     {
@@ -54,10 +54,10 @@
         "html_url": "https://github.com/zackchewa/awesome-china-mcp",
         "description": "Curated index of MCP servers for Chinese apps — connect your AI agent to 高德地图, 12306, 小红书, 飞书, 语雀, A股 and more. The open-source 'Composio for China'.",
         "language": null,
-        "stars": 218,
+        "stars": 220,
         "archived": false,
         "default_branch": "main",
-        "pushed_at": "2026-12-28T02:31:00Z"
+        "pushed_at": "2026-12-28T05:44:49Z"
       },
       "sync": {
         "state": "diverged",
@@ -85,7 +85,7 @@
         "html_url": "https://github.com/punkpeye/awesome-mcp-servers",
         "description": "A collection of MCP servers.",
         "language": null,
-        "stars": 99663,
+        "stars": 99704,
         "archived": false,
         "default_branch": "main",
         "pushed_at": "2026-12-23T01:38:15Z"
@@ -167,7 +167,7 @@
         "html_url": "https://github.com/anwenmp/MongoPlus",
         "description": "🔥🔥🔥使用MyBatisPlus的方式，优雅的操作MongoDB",
         "language": "Java",
-        "stars": 74,
+        "stars": 75,
         "archived": false,
         "default_branch": "dev",
         "pushed_at": "2026-12-27T16:16:15Z"

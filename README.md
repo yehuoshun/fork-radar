@@ -11,7 +11,7 @@
 
 [![update](https://github.com/yehuoshun/fork-radar/actions/workflows/update.yml/badge.svg)](https://github.com/yehuoshun/fork-radar/actions/workflows/update.yml)
 
-数据快照：2026-12-28 12:54 (UTC+8)
+数据快照：2026-12-29 14:00 (UTC+8)
 
 </div>
 
@@ -49,7 +49,7 @@
 
 | 仓库 | 上游 | 语言 | 我的改动 | 状态 | 说明 |
 | --- | --- | --- | --- | --- | --- |
-| [awesome-china-mcp](https://github.com/yehuoshun/awesome-china-mcp) | [zackchewa/awesome-china-mcp](https://github.com/zackchewa/awesome-china-mcp) ⭐218 | — | +19 | ✂️ +19 / −28 | 国内 App 的 MCP 服务索引 |
+| [awesome-china-mcp](https://github.com/yehuoshun/awesome-china-mcp) | [zackchewa/awesome-china-mcp](https://github.com/zackchewa/awesome-china-mcp) ⭐220 | — | +19 | ✂️ +19 / −28 | 国内 App 的 MCP 服务索引 |
 | [awesome-mcp-servers](https://github.com/yehuoshun/awesome-mcp-servers) | [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) ⭐99.7k | — | — | ⬇️ 落后 21 | MCP 服务器总表（punkpeye），我这份是纯副本，看内容请回上游 |
 
 ### ☕ Java 生态
@@ -59,7 +59,7 @@ MyBatis 周边与中间件扩展。
 | 仓库 | 上游 | 语言 | 我的改动 | 状态 | 说明 |
 | --- | --- | --- | --- | --- | --- |
 | [mybatis-plus-join](https://github.com/yehuoshun/mybatis-plus-join) | [bobo667/mybatis-plus-join](https://github.com/bobo667/mybatis-plus-join) ⭐146 | Java | — | ✅ 同步 | MyBatis-Plus 多表联查插件，完全照 MP 的用法写 |
-| [MongoPlus](https://github.com/yehuoshun/MongoPlus) | [anwenmp/MongoPlus](https://github.com/anwenmp/MongoPlus) ⭐74 | Java | — | ⬇️ 落后 133 | 把 MyBatis-Plus 的写法搬到 MongoDB 上；fork 过来只为跟踪上游 |
+| [MongoPlus](https://github.com/yehuoshun/MongoPlus) | [anwenmp/MongoPlus](https://github.com/anwenmp/MongoPlus) ⭐75 | Java | — | ⬇️ 落后 133 | 把 MyBatis-Plus 的写法搬到 MongoDB 上；fork 过来只为跟踪上游 |
 
 ### 🎮 游戏工具 / MOD / 资源
 
