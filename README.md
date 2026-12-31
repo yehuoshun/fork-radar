@@ -7,11 +7,11 @@
 我只翻 GitHub 第一页 —— 后面的仓库基本不看，fork 也跟着沉底。
 这张表把它们捞起来，标出哪些落后上游、哪些我动过手，每天自动刷新。
 
-**8** 个 fork · **4** 个我改过 · **2** 个落后上游 · **1** 个上游已失效
+**9** 个 fork · **4** 个我改过 · **3** 个落后上游 · **1** 个上游已失效
 
 [![update](https://github.com/yehuoshun/fork-radar/actions/workflows/update.yml/badge.svg)](https://github.com/yehuoshun/fork-radar/actions/workflows/update.yml)
 
-数据快照：2026-12-30 13:03 (UTC+8)
+数据快照：2026-12-31 13:08 (UTC+8)
 
 </div>
 
@@ -35,11 +35,11 @@
 
 | 分组 | 数量 | 其中我改过 |
 | --- | --- | --- |
-| 🧩 MCP / AI 工具链 | 2 | 1 |
+| 🧩 MCP / AI 工具链 | 3 | 1 |
 | ☕ Java 生态 | 2 | — |
 | 🎮 游戏工具 / MOD / 资源 | 3 | 2 |
 | 📦 待归类 | 1 | 1 |
-| **合计** | **8** | **4** |
+| **合计** | **9** | **4** |
 
 ## 分组
 
@@ -50,7 +50,8 @@
 | 仓库 | 上游 | 语言 | 我的改动 | 状态 | 说明 |
 | --- | --- | --- | --- | --- | --- |
 | [awesome-china-mcp](https://github.com/yehuoshun/awesome-china-mcp) | [zackchewa/awesome-china-mcp](https://github.com/zackchewa/awesome-china-mcp) ⭐220 | — | +19 | ✂️ +19 / −28 | 国内 App 的 MCP 服务索引 |
-| [awesome-mcp-servers](https://github.com/yehuoshun/awesome-mcp-servers) | [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) ⭐99.7k | — | — | ⬇️ 落后 25 | MCP 服务器总表（punkpeye），我这份是纯副本，看内容请回上游 |
+| [awesome-mcp-servers](https://github.com/yehuoshun/awesome-mcp-servers) | [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) ⭐99.8k | — | — | ⬇️ 落后 25 | MCP 服务器总表（punkpeye），我这份是纯副本，看内容请回上游 |
+| [awesome-dsh-plugin](https://github.com/yehuoshun/awesome-dsh-plugin) | [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) ⭐27.3k | JavaScript | — | ⬇️ 落后 299 | A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Har… |
 
 ### ☕ Java 生态
 
@@ -81,8 +82,9 @@ MyBatis 周边与中间件扩展。
 
 ## 值得回头看
 
-### ⬇️ 该同步了（2）
+### ⬇️ 该同步了（3）
 
+- **[awesome-dsh-plugin](https://github.com/yehuoshun/awesome-dsh-plugin)** — 落后上游 299 个提交
 - **[MongoPlus](https://github.com/yehuoshun/MongoPlus)** — 落后上游 133 个提交
 - **[awesome-mcp-servers](https://github.com/yehuoshun/awesome-mcp-servers)** — 落后上游 25 个提交
 
