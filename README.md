@@ -9,9 +9,9 @@
 
 **9** 个 fork · **4** 个我改过 · **3** 个落后上游 · **1** 个上游已失效
 
-[![update](https://github.com/yehuoshun/fork-radar/actions/workflows/update.yml/badge.svg)](https://github.com/yehuoshun/fork-radar/actions/workflows/update.yml)
+[![fork_radar](https://github.com/yehuoshun/my-cron/actions/workflows/task-fork_radar.yml/badge.svg)](https://github.com/yehuoshun/my-cron/actions/workflows/task-fork_radar.yml)
 
-数据快照：2027-01-01 10:25 (UTC+8)
+数据快照：2027-01-01 10:26 (UTC+8)
 
 </div>
 
@@ -113,19 +113,20 @@ MyBatis 周边与中间件扩展。
 
 ## 这套东西怎么用
 
-- **新增 fork 不用管**：只要 fork 了公开仓库，第二天自动出现在表里。想立刻看到就跑 `Actions → update → Run workflow`。
-- **分组放错了**：改 `curation.json` 里那一条的 `group`，push 后自动重排。
-- **想给自己也做一份**：fork 本仓库 → 改 `curation.json` → 删掉 `data/forks.json` → 跑一次 workflow。脚本只用 Python 标准库 + `GITHUB_TOKEN`，没有外部依赖。
+- **新增 fork 不用管**：只要 fork 了公开仓库，第二天自动出现在表里。想立刻看到就跑 `yehuoshun/my-cron` 的 `Actions → fork_radar · 刷新 fork 快照与 README → Run workflow`。
+- **分组放错了**：改 `curation.json` 里那一条的 `group`，下次刷新自动重排。
+- **想给自己也做一份**：fork [yehuoshun/my-cron](https://github.com/yehuoshun/my-cron)，配一个能读写自己 `fork-radar` 仓库的 `FORK_RADAR_TOKEN` secret，再跑 `fork_radar` 任务即可；逻辑只用 Python 标准库。
 
 ## 本地跑
 
+刷新逻辑在 [yehuoshun/my-cron](https://github.com/yehuoshun/my-cron) 的 `fork_radar` 任务里（`fork_radar/` 包）：
+
 ```bash
-python scripts/fetch_forks.py --token-file ../../config/github_token.txt   # 抓数据
-python scripts/build_readme.py                                             # 重算 README
-python scripts/build_readme.py --check                                     # 只校验是否过期
+python -m cron run fork_radar                                       # 抓取 + 渲染 + 提交回本仓库
+python tasks/fork_radar.py --dry-run --token-file <token 文件>      # 只算不提交，看会改哪些文件
 ```
 
-`fetch_forks.py` 也认 `GITHUB_TOKEN` / `GH_TOKEN` 环境变量。每次跑约 `2 + 2 × fork 数` 个请求，5000/小时的额度绰绰有余。
+凭据取 `FORK_RADAR_TOKEN` / `GITHUB_TOKEN` / `GH_TOKEN` 环境变量，或 `--token-file` 指定的文件。每次跑约 `2 × fork 数 + 15` 个请求，5000/小时的额度绰绰有余。
 
 ## License
 
